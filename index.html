@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Party App</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div class="app-container" id="app-container">
+        <!-- Input Card -->
+        <div class="card" id="input-card">
+            <h1>Party Time!</h1>
+            <p>Welcome to the ultimate celebration! 🎉<br>Please enter your name to join.</p>
+            <form id="name-form">
+                <input type="text" id="name-input" placeholder="Your awesome name" required autocomplete="off">
+                <button type="submit" id="submit-btn">Let's Celebrate!</button>
+            </form>
+        </div>
+        
+        <!-- Welcome Card (Initially Hidden) -->
+        <div class="card hide" id="welcome-card" style="display: none;">
+            <p class="greeting-pre">Welcome,</p>
+            <h1 class="highlight-name" id="display-name">Guest</h1>
+            <p class="greeting-post">The party has officially started! 🚀</p>
+            <button type="button" class="secondary-btn" id="reset-btn">Start Over</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
